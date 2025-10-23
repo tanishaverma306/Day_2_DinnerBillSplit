@@ -1,6 +1,6 @@
 #include <stdio.h>
 int main() {
-    float total_bill, tip_percent, tax_percent;
+    float total_bill;
     float tip, tax, meal_cost, share;
     float You, Friend2, Friend3;
     printf("Enter the meal cost:");
